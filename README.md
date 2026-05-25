@@ -18,7 +18,7 @@ This project implements a complete **ML pipeline for text analytics** on IMDB mo
 ## Project Structure
 
 ```
-ca2/
+ RecoupCa/
 ├── Text_Analytics_Pipeline.ipynb      # Main ML pipeline notebook
 ├── app.py                              # Streamlit deployment app
 ├── requirements.txt                    # Project dependencies
@@ -64,8 +64,8 @@ ca2/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/ca2-text-analytics.git
-   cd ca2-text-analytics
+   git clone https://github.com/YOUR_USERNAME/RecoupCa-text-analytics.git
+   cd RecoupCa-text-analytics
    ```
 
 2. **Create a virtual environment**
@@ -143,7 +143,7 @@ Metrics vary based on the dataset size used for training.
    git add .
    git commit -m "Initial commit: Text analytics pipeline"
    git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/ca2-text-analytics.git
+   git remote add origin https://github.com/YOUR_USERNAME/RecoupCa-text-analytics.git
    git push -u origin main
    ```
 

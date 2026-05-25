@@ -13,8 +13,8 @@
 ### 1.1 Create a new folder (if not already done)
 
 ```bash
-mkdir ca2-text-analytics
-cd ca2-text-analytics
+mkdir RecoupCa-text-analytics
+cd RecoupCa-text-analytics
 ```
 
 ### 1.2 Initialize a Python virtual environment
@@ -65,7 +65,7 @@ git init
 
 - Go to [GitHub](https://github.com)
 - Click "New repository"
-- Name: `ca2-text-analytics`
+- Name: `RecoupCa-text-analytics`
 - Description: "IMDB Sentiment Analysis - Text Analytics Pipeline"
 - Choose: Public (for easier deployment)
 - Click "Create repository"
@@ -76,7 +76,7 @@ git init
 git add .
 git commit -m "Initial commit: Text analytics ML pipeline with Streamlit deployment"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/ca2-text-analytics.git
+git remote add origin https://github.com/YOUR_USERNAME/RecoupCa-text-analytics.git
 git push -u origin main
 ```
 
@@ -104,7 +104,7 @@ git push -u origin main
 
 1. Click "New app"
 2. Select your GitHub account
-3. Choose repository: `ca2-text-analytics`
+3. Choose repository: `RecoupCa-text-analytics`
 4. Select branch: `main`
 5. Set main file path to: `app.py`
 6. Click "Deploy"
@@ -117,7 +117,7 @@ git push -u origin main
 
 ### 3.4 Access your app
 
-- Copy the public URL (e.g., `https://your-username-ca2-text-analytics.streamlit.app`)
+- Copy the public URL (e.g., `https://your-username-RecoupCa-text-analytics.streamlit.app`)
 - Share this link to use the app
 
 ## Step 4: File Structure for Deployment
@@ -125,7 +125,7 @@ git push -u origin main
 Ensure your GitHub repository has this structure:
 
 ```
-ca2-text-analytics/
+RecoupCa-text-analytics/
 │
 ├── Text_Analytics_Pipeline.ipynb    # Jupyter notebook with pipeline
 ├── app.py                            # Streamlit app
