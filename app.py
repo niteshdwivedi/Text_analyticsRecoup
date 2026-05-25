@@ -114,6 +114,9 @@ st.markdown(
     .stTabs [aria-selected="true"] {
         color: #1976d2;
     }
+    .stTabs [data-baseweb="tab"] p {
+        color: inherit !important;
+    }
     h4 {
         margin-top: 0.25rem;
         margin-bottom: 0.35rem;
@@ -122,6 +125,15 @@ st.markdown(
     }
     p, label {
         margin-bottom: 0.3rem;
+    }
+    h1, h2, h3, h4, h5, h6,
+    label,
+    div[data-testid="stMarkdownContainer"],
+    div[data-testid="stMarkdownContainer"] p,
+    div[data-testid="stMarkdownContainer"] li,
+    div[data-testid="stCaptionContainer"],
+    div[data-testid="stCaptionContainer"] p {
+        color: #16324f !important;
     }
     .stApp {
         background:
@@ -213,6 +225,7 @@ st.markdown(
     .compact-panel h4 {
         margin-top: 0;
         font-size: 1.2rem;
+        color: #12263f !important;
     }
     div[data-testid="stButton"] button {
         padding-top: 0.42rem;
@@ -223,18 +236,30 @@ st.markdown(
         line-height: 1.25;
         border: 1px solid rgba(203, 213, 225, 0.9);
         background: #ffffff;
-        color: #1e293b;
+        color: #1e293b !important;
     }
     div[data-testid="stTextArea"] textarea {
         min-height: 88px;
         border-radius: 14px;
         background: rgba(255, 255, 255, 0.95);
+        color: #16324f !important;
+        caret-color: #16324f;
+    }
+    div[data-testid="stTextArea"] textarea::placeholder {
+        color: #7b8794 !important;
+        opacity: 1;
     }
     div[data-testid="stAlert"] {
         border-radius: 14px;
     }
-    div[data-testid="stMarkdownContainer"] p {
-        color: #6b7280;
+    div[data-testid="stTextArea"] label,
+    div[data-testid="stTextArea"] p,
+    div[data-testid="stTextInput"] label,
+    div[data-testid="stTextInput"] p,
+    div[data-testid="stMetric"] label,
+    div[data-testid="stMetric"] div,
+    div[data-testid="stMetricValue"] {
+        color: #16324f !important;
     }
     button[kind="primary"] {
         background: #2d7dbc !important;
